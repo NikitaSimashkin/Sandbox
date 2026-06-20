@@ -4,6 +4,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
@@ -27,7 +28,8 @@ fun Parameters(
     parametersItem: ParametersItem,
     modifier: Modifier = Modifier,
 ) {
-    val textStyle = Typography.bodyPrimary
+    val textStyle = Typography.bodyMedium
+    val textColor = Colors.textSecondary
 
     val separator = @Composable {
         Text(
@@ -56,7 +58,7 @@ fun Parameters(
                 text = parametersItem.genres.joinToString(separator = ", ")
                     .replaceFirstChar { it.titlecase(Locale.ROOT) },
                 style = textStyle,
-                color = Colors.textPrimary,
+                color = textColor,
             )
             separator()
 
@@ -64,7 +66,7 @@ fun Parameters(
             Text(
                 text = parametersItem.year.toString(),
                 style = textStyle,
-                color = Colors.textPrimary,
+                color = textColor,
             )
             separator()
 
@@ -78,7 +80,7 @@ fun Parameters(
                     }
                 },
                 style = textStyle,
-                color = Colors.textPrimary,
+                color = textColor,
             )
             separator()
 
@@ -86,7 +88,7 @@ fun Parameters(
             Text(
                 text = parametersItem.duration,
                 style = textStyle,
-                color = Colors.textPrimary,
+                color = textColor,
             )
             separator()
 
@@ -94,7 +96,7 @@ fun Parameters(
             Text(
                 text = parametersItem.policy.ageRestriction,
                 style = textStyle,
-                color = Colors.textPrimary,
+                color = textColor,
             )
         }
 
@@ -123,10 +125,13 @@ private fun Quality(
     Text(
         text = text,
         style = textStyle,
-        color = Colors.textPrimary,
+        color = Colors.textAccent,
         modifier = modifier
             .padding(start = 8.dp)
-            .background(color = Colors.background)
+            .background(
+                color = Colors.backgroundAccent,
+                shape = RoundedCornerShape(4.dp),
+            )
             .padding(all = 4.dp),
     )
 }

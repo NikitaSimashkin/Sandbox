@@ -1,6 +1,6 @@
 [versions]
 # plugin
-android_gradle_plugin = "8.2.2"
+android_gradle_plugin = "8.9.0"
 kotlin = "2.0.21"
 
 # core
@@ -20,6 +20,7 @@ koin = "3.5.6"
 epoxy = "5.1.4"
 room = "2.6.1"
 paging = "3.3.4"
+leanback = "1.2.0"
 
 [libraries]
 # plugins
@@ -108,6 +109,7 @@ immutable_collections = { module = "org.jetbrains.kotlinx:kotlinx-collections-im
 epoxy = { module = "com.airbnb.android:epoxy", version.ref = "epoxy" }
 epoxy_processor = { module = "com.airbnb.android:epoxy-processor", version.ref = "epoxy" }
 koin = { module = "io.insert-koin:koin-android", version.ref = "koin" }
+leanback = { module = "androidx.leanback:leanback", version.ref = "leanback" }
 
 [bundles]
 

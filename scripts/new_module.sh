@@ -5,14 +5,21 @@ create_module() {
   local module_name=$2
   local base_dir
 
-  if [[ "$module_type" == "common" ]]; then
-    base_dir="common"
-  elif [[ "$module_type" == "features" ]]; then
-    base_dir="features"
-  else
-    echo "Invalid module type. Use 'common' or 'features'."
-    exit 1
-  fi
+  case "$module_type" in
+    "common")
+      base_dir="common"
+      ;;
+    "feature")
+      base_dir="features"
+      ;;
+    "app")
+      base_dir="apps"
+      ;;
+    *)
+      echo "Invalid module type. Use 'common', 'feature' or 'app'."
+      exit 1
+      ;;
+  esac
 
   local module_dir="$base_dir/$module_name"
   local settings_file="$base_dir/settings-$module_type.gradle.kts"
@@ -22,16 +29,33 @@ create_module() {
       exit 1
   fi
 
-  mkdir -p "$module_dir/src/main/java/ru/kram/sandbox/$module_type/$module_name"
+  local plugin_id
+  if [[ "$module_type" == "app" ]]; then
+      plugin_id="ru.kram.sandbox.application"
+  else
+      plugin_id="ru.kram.sandbox.library"
+  fi
+
+  local package_path
+  local namespace_package
+  if [[ "$module_type" == "app" ]]; then
+      package_path="ru/kram/sandbox/$module_name"
+      namespace_package="ru.kram.sandbox.$module_name"
+  else
+      package_path="ru/kram/sandbox/$module_type/$module_name"
+      namespace_package="ru.kram.sandbox.$module_type.$module_name"
+  fi
+
+  mkdir -p "$module_dir/src/main/java/$package_path"
   mkdir -p "$module_dir/src/main/res"
 
   cat <<EOF > "$module_dir/build.gradle.kts"
 plugins {
-    id("ru.kram.sandbox.library")
+    id("$plugin_id")
 }
 
 android {
-    namespace = "ru.kram.sandbox.$module_type.$module_name"
+    namespace = "$namespace_package"
 }
 
 dependencies {
@@ -53,7 +77,7 @@ EOF
 }
 
 if [[ $# -ne 2 ]]; then
-  echo "Usage: $0 <common|features> <module_name>"
+  echo "Usage: $0 <common|feature|app> <module_name>"
   exit 1
 fi
 

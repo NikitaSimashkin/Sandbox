@@ -60,6 +60,8 @@ dependencies {
     implementation(project(":features:textviewtest"))
     implementation(project(":features:workmanager"))
     implementation(project(":features:tvcompose"))
+    implementation(project(":features:leanback"))
+    implementation(project(":features:view_sandbox"))
 
     implementation(libs.androidx.core)
     implementation(libs.androidx.appcompat)

@@ -6,6 +6,8 @@ data class CardDetailsData(
     val shortDescription: String,
     val buttons: List<CardDetailsButton>,
     val trailer: VideoItem,
+    val state: CardDetailsState,
+    val gptSummaryItem: GptSummaryItem
 )
 
 sealed class CardDetailsButton(

@@ -5,75 +5,81 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
 data class AppTypography(
-    val headlinePrimary: TextStyle,
-    val headlineSecondary: TextStyle,
-    val headlineTertiary: TextStyle,
-    val bodyPrimary: TextStyle,
-    val bodySecondary: TextStyle,
-    val bodyTertiary: TextStyle,
-    val buttonPrimary: TextStyle,
-    val buttonSecondary: TextStyle,
-    val buttonTertiary: TextStyle,
-    val captionPrimary: TextStyle,
-    val captionSecondary: TextStyle,
+    val headlineLarge: TextStyle,
+    val headlineMedium: TextStyle,
+    val headlineSmall: TextStyle,
+    val titleLarge: TextStyle,
+    val titleMedium: TextStyle,
+    val titleSmall: TextStyle,
+    val bodyLarge: TextStyle,
+    val bodyMedium: TextStyle,
+    val bodySmall: TextStyle,
+    val labelLarge: TextStyle,
+    val labelMedium: TextStyle,
+    val labelSmall: TextStyle,
     val overline: TextStyle
 )
 
 val LightTypography = AppTypography(
-    headlinePrimary = TextStyle(
+    headlineLarge = TextStyle(
         fontSize = 48.sp,
         fontWeight = FontWeight.Bold,
         lineHeight = 56.sp
     ),
-    headlineSecondary = TextStyle(
+    headlineMedium = TextStyle(
         fontSize = 36.sp,
         fontWeight = FontWeight.Medium,
         lineHeight = 44.sp
     ),
-    headlineTertiary = TextStyle(
+    headlineSmall = TextStyle(
         fontSize = 24.sp,
         fontWeight = FontWeight.Medium,
         lineHeight = 32.sp
     ),
-    bodyPrimary = TextStyle(
-        fontSize = 20.sp,
-        fontWeight = FontWeight.Normal,
-        lineHeight = 28.sp
-    ),
-    bodySecondary = TextStyle(
-        fontSize = 18.sp,
-        fontWeight = FontWeight.Light,
-        lineHeight = 24.sp
-    ),
-    bodyTertiary = TextStyle(
-        fontSize = 16.sp,
-        fontWeight = FontWeight.Light,
-        lineHeight = 22.sp
-    ),
-    buttonPrimary = TextStyle(
+    titleLarge = TextStyle(
         fontSize = 22.sp,
         fontWeight = FontWeight.Bold,
+        lineHeight = 30.sp
+    ),
+    titleMedium = TextStyle(
+        fontSize = 20.sp,
+        fontWeight = FontWeight.Medium,
         lineHeight = 28.sp
     ),
-    buttonSecondary = TextStyle(
-        fontSize = 20.sp,
+    titleSmall = TextStyle(
+        fontSize = 18.sp,
         fontWeight = FontWeight.Medium,
         lineHeight = 26.sp
     ),
-    buttonTertiary = TextStyle(
+    bodyLarge = TextStyle(
         fontSize = 18.sp,
-        fontWeight = FontWeight.Medium,
+        fontWeight = FontWeight.Normal,
         lineHeight = 24.sp
     ),
-    captionPrimary = TextStyle(
-        fontSize = 14.sp,
+    bodyMedium = TextStyle(
+        fontSize = 16.sp,
         fontWeight = FontWeight.Normal,
         lineHeight = 20.sp
     ),
-    captionSecondary = TextStyle(
-        fontSize = 12.sp,
-        fontWeight = FontWeight.Light,
+    bodySmall = TextStyle(
+        fontSize = 14.sp,
+        fontWeight = FontWeight.Normal,
         lineHeight = 18.sp
+    ),
+    labelLarge = TextStyle(
+        fontSize = 14.sp,
+        fontWeight = FontWeight.Medium,
+        lineHeight = 20.sp
+    ),
+    labelMedium = TextStyle(
+        fontSize = 12.sp,
+        fontWeight = FontWeight.Medium,
+        lineHeight = 18.sp
+    ),
+    labelSmall = TextStyle(
+        fontSize = 10.sp,
+        fontWeight = FontWeight.Medium,
+        lineHeight = 14.sp
     ),
     overline = TextStyle(
         fontSize = 10.sp,

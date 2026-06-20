@@ -22,8 +22,10 @@ import ru.kram.sandbox.features.drawservice.DrawServiceFragment
 import ru.kram.sandbox.head.databinding.FragmentNavigationBinding
 import ru.kram.sandbox.features.edittext.EditTextFragment
 import ru.kram.sandbox.features.jobscheduler.JobServiceFragment
+import ru.kram.sandbox.features.leanback.LeanbackFragment
 import ru.kram.sandbox.features.textviewtest.TextViewTestFragment
 import ru.kram.sandbox.features.tvcompose.details.presentation.CardDetailsScreen
+import ru.kram.sandbox.features.view_sandbox.list.MonsterFragment
 
 class NavigationFragment: Fragment(R.layout.fragment_navigation) {
 
@@ -60,6 +62,9 @@ class NavigationFragment: Fragment(R.layout.fragment_navigation) {
 		receiverButton.setOnClickListener {
 			openFragment(ReceiverFragment())
 		}
+		monsterListButton.setOnClickListener {
+			openFragment(MonsterFragment())
+		}
 		drawService.setOnClickListener {
 			openFragment(DrawServiceFragment())
 		}
@@ -92,6 +97,9 @@ class NavigationFragment: Fragment(R.layout.fragment_navigation) {
 		}
 		tvcompose.setOnClickListener {
 			openFragment(CardDetailsScreenFragment())
+		}
+		leanback.setOnClickListener {
+			openFragment(LeanbackFragment())
 		}
 	}
 

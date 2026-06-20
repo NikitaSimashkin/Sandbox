@@ -1,6 +1,5 @@
 package ru.kram.pokemonpaging.presentation.composable
 
-import android.graphics.drawable.Icon
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row

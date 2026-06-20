@@ -7,7 +7,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import coil.compose.rememberAsyncImagePainter
 import ru.kram.sandbox.features.tvcompose.details.presentation.model.TitleItem
 import ru.kram.sandbox.features.tvcompose.utils.ImageWrapper
 import ru.kram.sandbox.features.tvcompose.utils.getPainter

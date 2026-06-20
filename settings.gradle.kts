@@ -48,6 +48,7 @@ rootProject.name = "Sandbox"
 apply(from = "common/settings-common.gradle.kts")
 apply(from = "features/settings-features.gradle.kts")
 apply(from = "ipctesting/settings-ipctesting.gradle.kts")
+apply(from = "apps/settings-app.gradle.kts")
 
 includeBuild("gradle-plugins")
 

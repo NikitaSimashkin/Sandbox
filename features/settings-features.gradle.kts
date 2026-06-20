@@ -39,3 +39,7 @@ include("features:textviewtest")
 include("features:workmanager")
 
 include("features:tvcompose")
+
+include("features:leanback")
+
+include("features:view_sandbox")

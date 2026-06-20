@@ -14,14 +14,14 @@ internal class GetCardDetailsUseCase {
             ),
             parametersItem = ParametersItem(
                 rating = 8.7f,
-                genres = listOf("Fantasy", "Drama", "Horror"),
+                genres = listOf("Фэнтези", "Драма",),
                 year = 2022,
-                countries = listOf("USA"),
-                duration = "45 min per episode",
+                countries = listOf("США"),
+                duration = "2 ч 10 мин",
                 policy = Policy.SixteenPlus,
                 qualities = listOf(Quality.HD, Quality.FullHD, Quality.UltraHD, Quality.FourK),
             ),
-            shortDescription = "A wizard attempting to capture Death to bargain for eternal life traps her younger brother Dream instead.",
+            shortDescription = "Динамичный фильм о мире будущего, где гигантские роботы заменили боксёров на ринге. Захватывающая история сочетает высокие технологии, напряжённые бои и человеческие эмоции",
             buttons = listOf(
                 CardDetailsButton.Watch(
                     text = "Watch Now",
@@ -47,6 +47,10 @@ internal class GetCardDetailsUseCase {
                 isSoundEnabled = false,
                 isLooping = true,
             ),
+            state = CardDetailsState.Main,
+            gptSummaryItem = GptSummaryItem(
+                text = "Прекрасное кино"
+            )
         )
     }
 

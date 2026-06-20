@@ -58,7 +58,11 @@ interface DiskImageStore {
 }
 
 interface LoadSourceData {
-    data class Url(val url: String) : LoadSourceData
+    data class Url(val url: String) : LoadSourceData {
+        fun a(){
+
+        }
+    }
     data class Resource(val resId: Int) : LoadSourceData
     data class File(val path: String) : LoadSourceData
     data class ByteArray(val data: kotlin.ByteArray) : LoadSourceData
